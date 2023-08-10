@@ -76,4 +76,5 @@
    - 若您没有能力自建反向代理，可使用本项目在此时期的临时接口，在运行nexttrace前输入下面这条命令(或保存到~/.bashrc中，这样就不用每次新开终端时重新输入一遍)：
        ```bash
        export NEXTTRACE_HOSTPORT=nexttrace-io-leomoe-api-a0.shop
+       此备用域名已被阻断
        ```
