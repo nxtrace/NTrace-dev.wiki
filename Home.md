@@ -9,8 +9,9 @@
         ```
     - macOS
         ```shell
-        sudo chown root:admin ${nexttrace_path}/nexttrace
-        sudo chmod +sx ${nexttrace_path}/nexttrace
+        sudo xattr -r -d com.apple.quarantine /path/to/nexttrace
+        sudo chown root:admin /path/to/nexttrace
+        sudo chmod +sx /path/to/nexttrace
         ```
         如果您是HomeBrew安装，路径大概是 /opt/homebrew/bin/nexttrace
 
